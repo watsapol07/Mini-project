@@ -1,7 +1,7 @@
 export function productspage() {
     const items = [
         ['อเมริกาโน่', 89], ['ลาเต้', 69], ['คาปูชิโน่', 79],
-        ['มอคค่า', 75], ['เอสเพรสโซ่', 59], ['โคลด์บรูว์', 99],
+        ['มอคค่า', 75], ['เอสเพรสโซ่', 59], ['Chang Cold Brew', 250],
     ]
     document.querySelector('#app').innerHTML = `
     <section class="mx-auto max-w-5xl px-8 py-16">
